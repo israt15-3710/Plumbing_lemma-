@@ -130,9 +130,6 @@ Pumping Lemma Lab is a learning project that connects automata theory with pract
 
 It also gives students a hands-on way to experiment with the pumping lemma instead of only reading its proof.
 
-## Academic Context
-
-B.Sc. in Software Engineering
 
 ## License
 
