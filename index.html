@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pumping Lemma Lab</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Pumping Lemma Lab</h1>
+    <p>Split a string into <b class="cx">x</b> <b class="cy">y</b> <b class="cz">z</b>, repeat <b class="cy">y</b>, and see whether it stays in the language.</p>
+    <label for="re">Regular expression</label>
+    <input id="re" value="10*1" spellcheck="false">
+    <small>U or | = union, * = star, e = empty string, \ = empty set</small>
+    <div id="examples"></div>
+    <p id="error" role="alert"></p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Test a string</h2>
+      <input id="test" placeholder="Leave empty to test ε" spellcheck="false">
+      <button id="testBtn">Test membership</button>
+      <p id="testOut"></p>
+    </section>
+
+    <section>
+      <h2>Short strings in the language</h2>
+      <button id="genBtn">List strings</button>
+      <p id="genOut"></p>
+    </section>
+
+    <section>
+      <h2>Minimum pumping length</h2>
+      <button id="minBtn">Find p</button>
+      <div id="minOut"></div>
+      <div id="pump" hidden>
+        <label for="s">String to pump (length at least p)</label>
+        <input id="s" spellcheck="false">
+        <label for="split">Valid split</label>
+        <select id="split"></select>
+        <label for="i">Repeat y: i = <span id="iVal">2</span></label>
+        <input id="i" type="range" min="0" max="6" value="2">
+        <div id="tiles"></div>
+        <p id="pumpOut"></p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
